@@ -1,0 +1,454 @@
+{
+  "id": 1,
+  "titre": "Sur les traces d’une résistante",
+  "questionCentrale": "Comment reconstituer, à partir de traces vérifiables, le parcours d’une femme passée par le Fort de Romainville ?",
+  "statut": "publie",
+  "resistante": {
+    "id": 1,
+    "nom": "Résistante à confirmer par l’équipe historique",
+    "statutPublication": "brouillon"
+  },
+  "etapes": [
+    {
+      "id": 101,
+      "ordre": 1,
+      "titre": "L’indice",
+      "consigne": "Observez la première trace. Avant de l’interpréter, demandez-vous d’où elle vient.",
+      "lieu": {
+        "id": 11,
+        "nom": "Entrée du Fort (poste de garde)",
+        "description": "Emplacement indicatif d’après le plan de 1944, à valider avec le Mémorial.",
+        "plan": {
+          "x": 440,
+          "y": 422
+        },
+        "accessible": true,
+        "site": "Fort de Romainville"
+      },
+      "indices": [
+        {
+          "id": 1001,
+          "ordre": 1,
+          "consigne": "Déchiffrez ce que les détenus ont écrit, et notez ce que vous pouvez lire avec certitude.",
+          "archive": {
+            "id": 501,
+            "titre": "Inscriptions de détenus",
+            "type": "photographie",
+            "nature": "archive",
+            "source": "Mémorial national des femmes en résistance et en déportation",
+            "cote": null,
+            "droits": "Diffusion autorisée par le Mémorial dans le cadre du projet Paris 8",
+            "statut": "a_valider",
+            "src": "archives/graffitis.jpg",
+            "auteur": "Brassaï",
+            "date": "1944",
+            "legende": "« Prison de Romainville » (annotation au dos du tirage). Inscriptions laissées par des détenus sur une poutre.",
+            "verso": "archives/graffitis-verso.jpg"
+          }
+        }
+      ],
+      "question": {
+        "id": 9001,
+        "libelle": "Avant d’interpréter une archive, que faut-il vérifier en premier ?",
+        "options": [
+          {
+            "id": "a",
+            "texte": "Sa provenance, sa cote et ses droits",
+            "correcte": true
+          },
+          {
+            "id": "b",
+            "texte": "Qu’elle soit esthétique",
+            "correcte": false
+          },
+          {
+            "id": "c",
+            "texte": "Seulement sa date",
+            "correcte": false
+          }
+        ],
+        "explication": "Une archive n’est exploitable que si l’on sait d’où elle vient (provenance, cote) et si l’on a le droit de la montrer. C’est la règle de traçabilité du dossier."
+      },
+      "illustration": "indice",
+      "documents": [
+        {
+          "id": 511,
+          "titre": "L’entrée du Fort et un mirador",
+          "type": "photographie",
+          "nature": "archive",
+          "source": "Mémorial national des femmes en résistance et en déportation",
+          "cote": null,
+          "droits": "Diffusion autorisée par le Mémorial dans le cadre du projet Paris 8",
+          "statut": "a_valider",
+          "src": "archives/p1-entree.jpg",
+          "auteur": "Photographe à préciser",
+          "date": "1944",
+          "legende": "Bâtiment d’entrée et mirador de surveillance."
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "ordre": 2,
+      "titre": "Avant l’arrestation",
+      "consigne": "Découvrez son environnement avant l’arrestation à travers un témoignage.",
+      "lieu": {
+        "id": 12,
+        "nom": "Chemin d’accès vers la cour",
+        "description": "Emplacement indicatif d’après le plan de 1944, à valider avec le Mémorial.",
+        "plan": {
+          "x": 478,
+          "y": 352
+        },
+        "accessible": true,
+        "site": "Fort de Romainville"
+      },
+      "indices": [
+        {
+          "id": 1002,
+          "ordre": 1,
+          "consigne": "Lisez ou écoutez le témoignage.",
+          "archive": {
+            "id": 502,
+            "titre": "Portrait ou témoignage",
+            "type": "audio/texte",
+            "nature": "temoignage",
+            "source": null,
+            "cote": null,
+            "droits": null,
+            "statut": "a_valider"
+          }
+        }
+      ],
+      "question": {
+        "id": 9002,
+        "libelle": "Un témoignage recueilli après les faits est…",
+        "options": [
+          {
+            "id": "a",
+            "texte": "Une preuve indiscutable",
+            "correcte": false
+          },
+          {
+            "id": "b",
+            "texte": "Une source précieuse, à croiser avec d’autres",
+            "correcte": true
+          },
+          {
+            "id": "c",
+            "texte": "Inutilisable",
+            "correcte": false
+          }
+        ],
+        "explication": "Le témoignage apporte un regard irremplaçable, mais la mémoire se reconstruit avec le temps : on le confronte aux archives écrites."
+      },
+      "illustration": "avant",
+      "documents": [
+        {
+          "id": 521,
+          "titre": "Clôtures de barbelés",
+          "type": "photographie",
+          "nature": "archive",
+          "source": "Mémorial national des femmes en résistance et en déportation",
+          "cote": null,
+          "droits": "Diffusion autorisée par le Mémorial dans le cadre du projet Paris 8",
+          "statut": "a_valider",
+          "src": "archives/p1-barbeles.jpg",
+          "auteur": "Photographe à préciser",
+          "date": "1944",
+          "legende": "Clôtures de fil barbelé devant les bâtiments du Fort."
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "ordre": 3,
+      "titre": "L’engagement",
+      "consigne": "Que dit ce document de son rôle dans la Résistance ?",
+      "lieu": {
+        "id": 13,
+        "nom": "Bâtiment des détenus",
+        "description": "Emplacement indicatif d’après le plan de 1944, à valider avec le Mémorial.",
+        "plan": {
+          "x": 500,
+          "y": 168
+        },
+        "accessible": true,
+        "site": "Fort de Romainville"
+      },
+      "indices": [
+        {
+          "id": 1003,
+          "ordre": 1,
+          "consigne": "Repérez les informations sur ses activités.",
+          "archive": {
+            "id": 503,
+            "titre": "Document d’archive",
+            "type": "document",
+            "nature": "archive",
+            "source": null,
+            "cote": null,
+            "droits": null,
+            "statut": "a_valider"
+          }
+        }
+      ],
+      "question": {
+        "id": 9003,
+        "libelle": "Pourquoi les traces écrites de la Résistance sont-elles souvent rares ?",
+        "options": [
+          {
+            "id": "a",
+            "texte": "La clandestinité poussait à en laisser le moins possible",
+            "correcte": true
+          },
+          {
+            "id": "b",
+            "texte": "Les résistantes n’écrivaient jamais",
+            "correcte": false
+          },
+          {
+            "id": "c",
+            "texte": "Tout a été conservé, elles ne sont pas rares",
+            "correcte": false
+          }
+        ],
+        "explication": "Dans la clandestinité, un document pouvait mettre des vies en danger. C’est pourquoi chaque trace conservée compte, et pourquoi il ne faut pas combler les vides par l’invention."
+      },
+      "illustration": "engagement",
+      "documents": [
+        {
+          "id": 531,
+          "titre": "Entrée d’une cellule à Romainville",
+          "type": "photographie",
+          "nature": "archive",
+          "source": "Mémorial national des femmes en résistance et en déportation",
+          "cote": "E144",
+          "droits": "Diffusion autorisée par le Mémorial dans le cadre du projet Paris 8",
+          "statut": "a_valider",
+          "src": "archives/porte-cellule-10.jpg",
+          "auteur": "Brassaï",
+          "date": "1944",
+          "legende": "« Entrée d’une cellule à Romainville » (annotation au dos du tirage).",
+          "verso": "archives/porte-cellule-10-verso.jpg"
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "ordre": 4,
+      "titre": "Le Fort",
+      "consigne": "Que reste-t-il de ce lieu aujourd’hui ?",
+      "lieu": {
+        "id": 14,
+        "nom": "Casemates des internés",
+        "description": "Emplacement indicatif d’après le plan de 1944, à valider avec le Mémorial.",
+        "plan": {
+          "x": 694,
+          "y": 252
+        },
+        "accessible": true,
+        "site": "Fort de Romainville"
+      },
+      "indices": [
+        {
+          "id": 1004,
+          "ordre": 1,
+          "consigne": "Comparez ce plan avec la maquette : retrouvez la cour des femmes et les casemates.",
+          "archive": {
+            "id": 504,
+            "titre": "Plan schématique du Fort, août 1944",
+            "type": "plan",
+            "nature": "reconstitution",
+            "source": "Mémorial national des femmes en résistance et en déportation",
+            "cote": null,
+            "droits": "Diffusion autorisée par le Mémorial dans le cadre du projet Paris 8",
+            "statut": "a_valider",
+            "src": "archives/plan-1944.jpg",
+            "auteur": "Plan publié (ouvrage transmis par le Mémorial)",
+            "date": "1944 (plan dessiné ultérieurement)",
+            "legende": "Plan schématique publié avec une photographie aérienne prise en août 1944, avant la Libération : bâtiment des détenus, cour grillagée séparée en cour des femmes et cour des hommes, casemates, Kommandantur."
+          }
+        }
+      ],
+      "question": {
+        "id": 9004,
+        "libelle": "Ce visuel est signalé comme « reconstitution ». Qu’est-ce que cela signifie ?",
+        "options": [
+          {
+            "id": "a",
+            "texte": "C’est une photo d’époque",
+            "correcte": false
+          },
+          {
+            "id": "b",
+            "texte": "C’est une représentation construite à partir de sources",
+            "correcte": true
+          },
+          {
+            "id": "c",
+            "texte": "C’est une invention",
+            "correcte": false
+          }
+        ],
+        "explication": "Une reconstitution aide à se représenter un lieu, mais ce n’est pas un document d’époque : le dispositif la signale toujours comme telle."
+      },
+      "illustration": "fort",
+      "photos": [
+        {
+          "fichier": "Porte du fort de Romainville.jpg",
+          "legende": "L’entrée du Fort aujourd’hui (photographie de 2017).",
+          "nature": "photo_actuelle",
+          "credit": "Wikimedia Commons – licence libre, auteur et licence exacte à vérifier sur la page du fichier"
+        },
+        {
+          "fichier": "BF 2 - LES LILAS - Panorama du Fort de Romainville (coté Nord-Est).JPG",
+          "legende": "Panorama du Fort côté nord-est, carte postale ancienne du début du XXe siècle, avant la guerre.",
+          "nature": "carte_postale",
+          "credit": "Wikimedia Commons – licence libre, auteur et licence exacte à vérifier sur la page du fichier"
+        }
+      ],
+      "documents": [
+        {
+          "id": 541,
+          "titre": "Intérieur d’une casemate",
+          "type": "photographie",
+          "nature": "archive",
+          "source": "Mémorial national des femmes en résistance et en déportation",
+          "cote": "E141",
+          "droits": "Diffusion autorisée par le Mémorial dans le cadre du projet Paris 8",
+          "statut": "a_valider",
+          "src": "archives/casemate-interieur.jpg",
+          "auteur": "Brassaï",
+          "date": "1944",
+          "legende": "Intérieur voûté avec des bancs (tirage annoté « Romainville »).",
+          "verso": "archives/casemate-interieur-verso.jpg"
+        },
+        {
+          "id": 542,
+          "titre": "Grille d’une prison de Romainville",
+          "type": "photographie",
+          "nature": "archive",
+          "source": "Mémorial national des femmes en résistance et en déportation",
+          "cote": "E142",
+          "droits": "Diffusion autorisée par le Mémorial dans le cadre du projet Paris 8",
+          "statut": "a_valider",
+          "src": "archives/grille-20.jpg",
+          "auteur": "Brassaï",
+          "date": "1944",
+          "legende": "« Grille d’une prison de Romainville » (annotation au dos du tirage).",
+          "verso": "archives/grille-20-verso.jpg"
+        },
+        {
+          "id": 543,
+          "titre": "Alignement de casemates",
+          "type": "photographie",
+          "nature": "archive",
+          "source": "Mémorial national des femmes en résistance et en déportation",
+          "cote": null,
+          "droits": "Diffusion autorisée par le Mémorial dans le cadre du projet Paris 8",
+          "statut": "a_valider",
+          "src": "archives/p1-casemates.jpg",
+          "auteur": "Photographe à préciser",
+          "date": "1944",
+          "legende": "Les casemates voûtées adossées au rempart."
+        },
+        {
+          "id": 544,
+          "titre": "Façade de la casemate n° 20",
+          "type": "photographie",
+          "nature": "archive",
+          "source": "Mémorial national des femmes en résistance et en déportation",
+          "cote": null,
+          "droits": "Diffusion autorisée par le Mémorial dans le cadre du projet Paris 8",
+          "statut": "a_valider",
+          "src": "archives/p1-facade.jpg",
+          "auteur": "Photographe à préciser",
+          "date": "1944",
+          "legende": "Façade d’une casemate portant le numéro 20."
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "ordre": 5,
+      "titre": "Départ et liens",
+      "consigne": "Quelles autres femmes croisent son parcours ?",
+      "lieu": {
+        "id": 15,
+        "nom": "Route des convois",
+        "description": "Emplacement indicatif d’après le plan de 1944, à valider avec le Mémorial.",
+        "plan": {
+          "x": 565,
+          "y": 124
+        },
+        "accessible": true,
+        "site": "Fort de Romainville"
+      },
+      "indices": [
+        {
+          "id": 1005,
+          "ordre": 1,
+          "consigne": "Repérez les noms et les liens mentionnés.",
+          "archive": {
+            "id": 505,
+            "titre": "Document sur la déportation et les liens avec d’autres femmes",
+            "type": "document",
+            "nature": "archive",
+            "source": null,
+            "cote": null,
+            "droits": null,
+            "statut": "a_valider"
+          }
+        }
+      ],
+      "question": {
+        "id": 9005,
+        "libelle": "Quand peut-on relier deux parcours dans la fresque ?",
+        "options": [
+          {
+            "id": "a",
+            "texte": "Quand cela paraît vraisemblable",
+            "correcte": false
+          },
+          {
+            "id": "b",
+            "texte": "Quand une source atteste le lien",
+            "correcte": true
+          },
+          {
+            "id": "c",
+            "texte": "Toujours, pour enrichir la fresque",
+            "correcte": false
+          }
+        ],
+        "explication": "Chaque lien de la fresque repose sur une archive justificative (RelationHistorique → Archive). Pas de lien « supposé » non signalé."
+      },
+      "illustration": "liens",
+      "photos": [
+        {
+          "fichier": "Plaque convoi des 31000 Fort de Romainville.jpg",
+          "legende": "Plaque à la mémoire des résistantes parties de Romainville pour Auschwitz (convoi des 31000).",
+          "nature": "plaque",
+          "credit": "Wikimedia Commons – licence libre, auteur et licence exacte à vérifier sur la page du fichier"
+        }
+      ],
+      "documents": [
+        {
+          "id": 551,
+          "titre": "Intérieur d’un bâtiment du Fort",
+          "type": "photographie",
+          "nature": "archive",
+          "source": "Mémorial national des femmes en résistance et en déportation",
+          "cote": null,
+          "droits": "Diffusion autorisée par le Mémorial dans le cadre du projet Paris 8",
+          "statut": "a_valider",
+          "src": "archives/p2-couloir.jpg",
+          "auteur": "Photographe à préciser",
+          "date": "1944",
+          "legende": "Local intérieur, fenêtre grillagée."
+        }
+      ]
+    }
+  ]
+}
