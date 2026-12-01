@@ -123,21 +123,86 @@ export function fort() {
 <g stroke="#7C8358" stroke-width="1.3" stroke-linecap="round">${Array.from({ length: 30 }, (_, i) => `<line x1="${i * 14}" y1="${222 + (i % 3) * 8}" x2="${i * 14 + 3}" y2="${214 + (i % 3) * 8}"/>`).join('')}</g>`)
 }
 
+
 export function liens() {
   const id = uid()
-  const nodes: [number, number][] = [[64, 64], [200, 44], [336, 62], [64, 190], [336, 188]]
-  const portrait = (x: number, y: number, main = false) => `
-<g transform="rotate(${main ? 0 : ((x + y) % 9) - 4} ${x} ${y})">
-<rect x="${x - 30}" y="${y - 36}" width="60" height="72" fill="#FBF6EC" stroke="${main ? P.plum : '#D2C3A8'}" stroke-width="${main ? 3 : 1}"/>
-<rect x="${x - 23}" y="${y - 29}" width="46" height="46" fill="${main ? '#E7D3E0' : '#E6DAC5'}"/>
-<circle cx="${x}" cy="${y - 12}" r="9" fill="${main ? P.plum : '#B3A189'}"/><path d="M${x - 17} ${y + 17} q 17 -26 34 0z" fill="${main ? P.plum : '#B3A189'}"/>
-<line x1="${x - 18}" y1="${y + 27}" x2="${x + 18}" y2="${y + 27}" stroke="#9C8B74" stroke-width="1.5"/></g>`
-  return wrap(id, 'Illustration : des parcours reliés par un fil rouge', `
-<rect width="400" height="250" fill="#E9DFCB"/>
-${nodes.map(([x, y]) => `<line x1="200" y1="140" x2="${x}" y2="${y - 34}" stroke="${P.red}" stroke-width="1.8"/>`).join('')}
-${nodes.map(([x, y]) => portrait(x, y)).join('')}
-${portrait(200, 150, true)}
-${nodes.map(([x, y]) => pin(x, y - 34, 4.5)).join('')}${pin(200, 116)}`)
+  const base = import.meta.env.BASE_URL
+
+  const nodes = [
+    { x: 64, y: 64, photo: 'p1-entree.jpg', titre: 'Entrée' },
+    { x: 200, y: 44, photo: 'graffitis.jpg', titre: 'Graffitis' },
+    { x: 336, y: 62, photo: 'grille-20.jpg', titre: 'Grille' },
+    { x: 64, y: 190, photo: 'casemate-interieur.jpg', titre: 'Casemate' },
+    { x: 336, y: 188, photo: 'porte-cellule-10.jpg', titre: 'Cellule' }
+  ]
+
+  const portrait = (
+    x: number,
+    y: number,
+    photo: string,
+    titre: string,
+    main = false
+  ) => `
+    <g transform="rotate(${main ? 0 : ((x + y) % 9) - 4} ${x} ${y})">
+
+      <rect
+        x="${x - 30}"
+        y="${y - 36}"
+        width="60"
+        height="72"
+        fill="#FBF6EC"
+        stroke="${main ? P.plum : '#D2C3A8'}"
+        stroke-width="${main ? 3 : 1}"
+      />
+
+      <image
+        href="${base}archives/${photo}"
+        x="${x - 25}"
+        y="${y - 29}"
+        width="50"
+        height="48"
+        preserveAspectRatio="xMidYMid slice"
+      />
+
+      <text
+        x="${x}"
+        y="${y + 28}"
+        text-anchor="middle"
+        font-family="Courier New, monospace"
+        font-size="7"
+        fill="#554536"
+      >${titre}</text>
+
+    </g>
+  `
+
+  return wrap(id, 'Fresque photographique du Fort', `
+    <rect width="400" height="250" fill="#E9DFCB"/>
+
+    ${nodes.map(({ x, y }) => `
+      <line
+        x1="200"
+        y1="116"
+        x2="${x}"
+        y2="${y - 34}"
+        stroke="${P.red}"
+        stroke-width="1.8"
+      />
+    `).join('')}
+
+    ${nodes.map(({ x, y, photo, titre }) =>
+      portrait(x, y, photo, titre)
+    ).join('')}
+
+    ${portrait(200, 150, 'p1-facade.jpg', 'Le Fort', true)}
+
+    ${nodes.map(({ x, y }) =>
+      pin(x, y - 34, 4.5)
+    ).join('')}
+
+    ${pin(200, 116)}
+  `)
 }
+
 
 export const illustrations: Record<string, () => string> = { heroFort, indice, avant, engagement, fort, liens }
